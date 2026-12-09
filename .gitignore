@@ -3,6 +3,7 @@
 .env.*
 config.local.php
 
+
 # 依存パッケージ
 /vendor/
 /node_modules/
@@ -18,3 +19,21 @@ config.local.php
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 除外ファイル
+data.php
+functions.php
+get.php
+get_confirm.php
+hairetsu.php
+hello.php
+hensu.php
+include.php
+input original.php
+kansu.php
+omikuji.php
+post_confirm.php
+post.php
+read.php
+
+

@@ -21,6 +21,6 @@
     <p>感想: <input type="text" name="comment" size="40"></p>
     <p><input type="submit" value="送信"></p>
   </form>
-  <p><a href="read.php">登録一覧を見る（read.php）</a> ／ <a href="index.php">index.php へ戻る</a></p>
+  <p><a href="kanban.php">登録一覧を見る（kanban.php）</a> </p>
 </body>
 </html>
