@@ -2,7 +2,7 @@
   require_once 'functions.php';
   // data/data.csv を読み込みモード("r")で開く
   // 流れ: $file = fopen("data/data.csv", "r"); → 失敗したら exit でメッセージ
-    $file = fopen("data/data.csv","r");
+    $file = fopen("data.csv","r");
 //読み込み失敗した場合の処理
 // exit()は、そこで処理を止める&（）の中を表示する
     if($file == false){
@@ -15,7 +15,7 @@
 <head>
 <meta charset="UTF-8">
 <title>アンケート一覧</title>
-
+<a href="input.php">入力フォーム（input.php）</a>
 <style>
   body {
     font-family: sans-serif;
@@ -67,7 +67,7 @@ let tasks = [
         $task = trim(fgets($file));
         if ($task !== "") {
           $data = explode(",", $task);
-          $recode = implode(" / ", $data);
+          $recode = implode(" ", $data);
           // 1列目($data[0])をカードタイトルにする場合（json_encodeで安全に文字列化）
           echo json_encode($recode, JSON_UNESCAPED_UNICODE) . ",";
         }

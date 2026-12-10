@@ -10,7 +10,7 @@
 
   // data/data.csv を追記モード("a")で開いて、$line を書き込み、閉じる
   // 流れ: fopen("data/data.csv", "a") → 失敗チェック → fwrite → fclose
-    $file = fopen("data/data.csv","a");
+    $file = fopen("data.csv","a");
     fwrite($file,$line);
     fclose($file);
 
@@ -24,7 +24,7 @@
 <body>
   <h1>登録しました。</h1>
   <p>
-    <a href="read.php">一覧を見る（read.php）</a> ／
+    <a href="kanban.php">一覧を見る（kanban.php）</a> ／
     <a href="input.php">入力に戻る（input.php）</a> ／
     <a href="index.php">index.php へ戻る</a>
   </p>

@@ -1,13 +1,12 @@
 ①課題名
+アンケート結果KANNBAN表示アプリ
 
-アンケートKANNBAN
 ②課題内容（どんな作品か）
-
     アンケート結果をKANBANで表示する。
 
 ③アプリのデプロイURL
 
-https://kawadiamond.github.io/apiapp/index.html
+https://kawadiamond.sakura.ne.jp/php/index.php
 ④アプリのログイン用IDまたはPassword（ある場合）
 ⑤工夫した点・こだわった点
 
