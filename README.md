@@ -6,7 +6,8 @@
 
 ③アプリのデプロイURL
 
-https://kawadiamond.sakura.ne.jp/php/index.php
+https://kawadiamond.sakura.ne.jp/php01/index.php
+
 ④アプリのログイン用IDまたはPassword（ある場合）
 ⑤工夫した点・こだわった点
 
@@ -17,6 +18,8 @@ https://kawadiamond.sakura.ne.jp/php/index.php
 
     PHPのコードの内容、およびhtml言語、Javascriptとの表示方式の組み合わせむずかしい。
     アンケート表示方法、ナンバリング、ダッシュボード表示機能
+    さくらサーバーへのアップロード
+    functions.phpが必要であったことに気づくこと
 
 
 ⑦フリー項目（感想、シェアしたいこと等なんでも）
